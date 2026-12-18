@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todoroki Racing | Home</title>
+<meta name="description" content="Todoroki Racing is a STEM Racing Japan student team aiming to win the national Professional class and compete at the World Finals.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Todoroki Racing | Home">
+<meta property="og:description" content="Todoroki Racing is a STEM Racing Japan student team aiming to win the national Professional class and compete at the World Finals.">
+<meta property="og:site_name" content="Todoroki Racing">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/0f5a268c2cf51be6f0476ad7aafd1f50.png">
+<link rel="apple-touch-icon" href="../assets/0f5a268c2cf51be6f0476ad7aafd1f50.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&amp;family=Noto+Sans+JP:wght@300;400;500;700;900&amp;display=swap">
+<style>
+h1,h2,h3,h4,h5,h6,th,strong,b{font-weight:400}
+h1,h2,h3{word-break:auto-phrase;text-wrap:balance}
+p{text-wrap:pretty}
+:is(a,button,input,select,textarea,summary):focus-visible{outline:2px solid #FF6A33;outline-offset:3px}
+.tr-facts{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:900px){.tr-facts{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px!important;row-gap:36px!important}}
+body{margin:0;background:#0D0E11}
+a{color:#FF6A33}a:hover{color:#FF8A5C}
+@keyframes tr-rise{from{opacity:0;transform:translateY(60%)}to{opacity:1;transform:none}}
+@keyframes tr-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes tr-up{from{opacity:0;transform:translateY(100%)}to{opacity:1;transform:none}}
+@keyframes tr-from-left{from{opacity:0;transform:translateX(-0.5em)}to{opacity:1;transform:none}}
+@keyframes tr-from-right{from{opacity:0;transform:translateX(0.5em)}to{opacity:1;transform:none}}
+@keyframes tr-spin-in{from{opacity:0;transform:rotate(-180deg) scale(2.2)}to{opacity:1;transform:none}}
+.tr-loader.tr-out{pointer-events:none}
+.tr-loader-panel{clip-path:inset(0);transition:clip-path 1s cubic-bezier(.76,0,.24,1)}
+.tr-out .tr-loader-panel{clip-path:inset(0 0 100% 0)}
+.tr-loader-rest{transition:opacity .35s ease}
+.tr-out .tr-loader-rest{opacity:0}
+@keyframes tr-flow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes tr-flow-in{from{opacity:0;transform:translateX(70vw)}to{opacity:1;transform:none}}
+.tr-marquee{opacity:0}
+.tr-stem .tr-marquee{animation:tr-flow-in .9s cubic-bezier(.16,.8,.3,1) both}
+.tr-marquee-track{animation:tr-flow 8s linear infinite}
+.tr-loader-bar{width:100%;transform-origin:left;transform:scaleX(0)}
+.tr-run .tr-loader-bar{animation:tr-bar 1s cubic-bezier(.4,0,.2,1) both}
+.tr-hero video{transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.tr-hero.tr-pre video{transform:scale(1.12)}
+.tr-hero .tr-line{display:block;overflow:hidden;padding:.04em .12em .04em 0}
+.tr-hero .tr-line>span{display:block}
+.tr-hero.tr-pre .tr-line>span{opacity:0;transform:translateY(100%)}
+.tr-hero.tr-reveal .tr-line>span{animation:tr-up .9s .45s cubic-bezier(.2,.7,.2,1) both}
+.tr-hero.tr-reveal .tr-line+.tr-line>span{animation-delay:.6s}
+@keyframes rv-up{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes rv-right{from{opacity:0;transform:translateX(56px)}to{opacity:1;transform:none}}
+@keyframes rv-pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+@keyframes rv-wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.tr-rv [data-rv-i]{opacity:0}
+.tr-rv [data-rv-i="wipe"]{opacity:1;clip-path:inset(0 100% 0 0)}
+.tr-rv.tr-in [data-rv-i]{animation:rv-up .8s cubic-bezier(.2,.7,.2,1) both}
+.tr-rv.tr-in [data-rv-i="right"]{animation-name:rv-right}
+.tr-rv.tr-in [data-rv-i="pop"]{animation:rv-pop .7s cubic-bezier(.2,.8,.3,1.2) both}
+.tr-rv.tr-in [data-rv-i="wipe"]{animation:rv-wipe 1s cubic-bezier(.76,0,.24,1) .15s both}
+.tr-rv.tr-in [data-rv-n="1"]{animation-delay:.09s}.tr-rv.tr-in [data-rv-n="2"]{animation-delay:.18s}.tr-rv.tr-in [data-rv-n="3"]{animation-delay:.27s}
+.tr-rv.tr-in [data-rv-n="4"]{animation-delay:.36s}.tr-rv.tr-in [data-rv-n="5"]{animation-delay:.45s}.tr-rv.tr-in [data-rv-n="6"]{animation-delay:.54s}
+.tr-rv.tr-in [data-rv-n="7"]{animation-delay:.63s}.tr-rv.tr-in [data-rv-n="8"]{animation-delay:.72s}
+@media (prefers-reduced-motion:reduce){.tr-rv [data-rv-i]{opacity:1!important;clip-path:none!important;animation:none!important}}
+@media (prefers-reduced-motion:reduce){.tr-marquee-track{animation:none}.tr-loader,.tr-hero video{transition:none}.tr-hero .tr-line>span{animation:none!important;opacity:1!important;transform:none!important}}
+.tr-row>*{flex:0 0 calc((100% - (var(--n) - 1) * var(--g)) / var(--n));min-width:0;box-sizing:border-box}
+.tr-n2{--n:2}@media (max-width:640px){.tr-n2{--n:1}}
+.tr-n3{--n:3}@media (max-width:720px){.tr-n3{--n:1}}
+.tr-n4{--n:4}@media (max-width:1000px){.tr-n4{--n:2}}@media (max-width:560px){.tr-n4{--n:1}}
+.tr-n5{--n:5}@media (max-width:1100px){.tr-n5{--n:3}}@media (max-width:640px){.tr-n5{--n:1}}
+.tr-n5c{--n:3}@media (max-width:700px){.tr-n5c{--n:2}}@media (max-width:480px){.tr-n5c{--n:1}}
+.tr-n6{--n:3}@media (max-width:900px){.tr-n6{--n:2}}@media (max-width:560px){.tr-n6{--n:1}}
+</style>
+<style>sc-if{display:contents}</style>
+<noscript><style>#dc-root{visibility:visible!important}sc-if{display:none}</style></noscript>
+</head>
+<body>
+<div id="dc-root" style="visibility:hidden">
+<div style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; color: #F3F2EE; background: #0D0E11; min-height: 100vh">
+
+<sc-if value="{{ showLoader }}" hint-placeholder-val="{{ false }}">
+<div class="{{ loaderClass }}" role="status" aria-label="Loading" style="position: fixed; inset: 0; z-index: 100">
+<div class="tr-loader-rest" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; top: min(100vh, max(520px, calc(56.25vw + 80px)), 800px); background: #FF5A1F"></div>
+<div class="tr-loader-panel" style="position: absolute; top: 0; left: 0; right: 0; height: min(100vh, max(520px, calc(56.25vw + 80px)), 800px); overflow: hidden; background: #FF5A1F; color: #0D0E11; display: grid; place-items: center">
+<div class="tr-marquee" aria-hidden="true" style="width: 100%; overflow: hidden; font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: clamp(56px, 10vw, 150px); line-height: 1.1; color: #0D0E11">
+<div class="tr-marquee-track" style="display: flex; width: max-content">
+<div style="display: flex; align-items: center; gap: 0.3em; padding-right: 0.3em; flex-shrink: 0"><span>STEM</span><span style="font-weight: 300">×</span><span>F1</span><span style="font-weight: 300; opacity: 0.35">/</span><span>STEM</span><span style="font-weight: 300">×</span><span>F1</span><span style="font-weight: 300; opacity: 0.35">/</span><span>STEM</span><span style="font-weight: 300">×</span><span>F1</span><span style="font-weight: 300; opacity: 0.35">/</span></div>
+<div style="display: flex; align-items: center; gap: 0.3em; padding-right: 0.3em; flex-shrink: 0"><span>STEM</span><span style="font-weight: 300">×</span><span>F1</span><span style="font-weight: 300; opacity: 0.35">/</span><span>STEM</span><span style="font-weight: 300">×</span><span>F1</span><span style="font-weight: 300; opacity: 0.35">/</span><span>STEM</span><span style="font-weight: 300">×</span><span>F1</span><span style="font-weight: 300; opacity: 0.35">/</span></div>
+</div>
+</div>
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 34%; height: 1px; background: rgba(13, 14, 17, 0.3)"><div class="tr-loader-bar" style="height: 3px; margin-top: -1px; background: #0D0E11"></div></div>
+<span aria-hidden="true" style="position: absolute; left: 32px; bottom: 28px; font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.2em; color: #0D0E11">TODOROKI RACING / STEM RACING TEAM</span>
+</div>
+</div>
+</sc-if>
+
+<header style="border-bottom: 1px solid #2A2D34">
+<div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="./" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #F3F2EE; min-height: 44px">
+<img src="../assets/0f5a268c2cf51be6f0476ad7aafd1f50.png" alt="Todoroki Racing home" style="height: 48px; width: auto; display: block">
+</a>
+<nav aria-label="Main menu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; font-size: 14px; font-weight: 400">
+<a href="./" aria-current="page" style="color: #FF6A33; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Home</a>
+<a href="stem-racing.html" style="color: #F3F2EE; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">About STEM Racing</a>
+<a href="team.html" style="color: #F3F2EE; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Team</a>
+<a href="members.html" style="color: #F3F2EE; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Members</a>
+<a href="sponsors.html#plans" style="background: #FF5A1F; color: #0D0E11; font-weight: 400; text-decoration: none; padding: 0 20px; min-height: 44px; display: inline-flex; align-items: center; border-radius: 2px">Become a Sponsor</a>
+<div role="group" aria-label="Language" style="display: inline-flex; align-items: center; border: 1px solid #6B6E76; border-radius: 2px; overflow: hidden; font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 13px; letter-spacing: 0.08em">
+<a href="../" lang="ja" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; background: transparent; color: #F3F2EE">JA</a>
+<a href="./" lang="en" aria-current="true" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; background: #F3F2EE; color: #0D0E11">EN</a>
+</div>
+</nav>
+</div>
+</header>
+
+<section class="{{ heroClass }}" aria-label="Todoroki Racing" style="position: relative; aspect-ratio: 16 / 9; max-height: 720px; min-height: 440px; width: 100%; overflow: hidden; background: #17191E">
+<div style="position: absolute; top: 44%; left: 58%; width: {{ machineWidth }}; transform: translate(-50%, -50%); aspect-ratio: 16 / 9; -webkit-mask-image: radial-gradient(ellipse 50% 50% at center, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at center, #000 62%, transparent 100%)">
+<video src="../assets/8dc38faffa3130b2e94337a3e4771227.mp4" autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline" aria-label="Todoroki Racing car with airflow" style="width: 100%; height: 100%; object-fit: cover; display: block"></video>
+</div>
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 55%; background: linear-gradient(to top, rgba(13, 14, 17, 0.85), rgba(13, 14, 17, 0))"></div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; max-width: 1280px; margin: 0 auto; padding: 0 32px clamp(32px, 5vw, 64px); box-sizing: border-box">
+<h1 style="margin: 0; font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: clamp(52px, 9.5vw, 150px); line-height: 0.9; letter-spacing: -0.01em; text-transform: uppercase; color: #F3F2EE"><span class="tr-line"><span>Todoroki</span></span><span class="tr-line"><span>Racing</span></span></h1>
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px" data-rv="s1" class="{{ rv.s1 }}">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); font-weight: 400; line-height: 1.3" data-rv-i="up" data-rv-n="1">Small cars,<br>real engineering.</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.9; color: #B8BBC2" data-rv-i="up" data-rv-n="2">STEM Racing (formerly F1 in Schools) is an international STEM education programme endorsed by F1. More than a million students in over 60 countries take part, and in Japan it is backed by the Ministry of Education (MEXT) among others. Teams design and build miniature F1 cars, competing on speed and on the strength of the team as a whole.</p>
+</div>
+<a href="stem-racing.html" style="color: #F3F2EE; font-weight: 400; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 10px; border-bottom: 2px solid #FF5A1F" data-rv-i="up" data-rv-n="0">Learn more about STEM Racing</a>
+</div>
+<div class="tr-facts" style="display: grid; gap: 48px 48px">
+<div style="border-top: 1px solid #2A2D34; padding-top: 28px; display: flex; flex-direction: column; gap: 12px" data-rv-i="up" data-rv-n="0">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: clamp(36px, 4.2vw, 56px); line-height: 1; color: #F3F2EE">60+</span>
+<span style="font-size: 17px; font-weight: 400">countries</span>
+<span style="font-size: 14px; line-height: 1.8; color: #A3A6AE">A global education programme where students around the world compete under the same rules.</span>
+</div>
+<div style="border-top: 1px solid #2A2D34; padding-top: 28px; display: flex; flex-direction: column; gap: 12px" data-rv-i="up" data-rv-n="1">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: clamp(36px, 4.2vw, 56px); line-height: 1; color: #F3F2EE">1M+</span>
+<span style="font-size: 17px; font-weight: 400">students</span>
+<span style="font-size: 14px; line-height: 1.8; color: #A3A6AE">More than a million students worldwide have taken part in the competition.</span>
+</div>
+<div style="border-top: 1px solid #2A2D34; padding-top: 28px; display: flex; flex-direction: column; gap: 12px" data-rv-i="up" data-rv-n="2">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: clamp(36px, 4.2vw, 56px); line-height: 1; color: #F3F2EE">3–6</span>
+<span style="font-size: 17px; font-weight: 400">students per team</span>
+<span style="font-size: 14px; line-height: 1.8; color: #A3A6AE">Members split the roles, from design and manufacturing to marketing and presenting.</span>
+</div>
+<div style="border-top: 1px solid #2A2D34; padding-top: 28px; display: flex; flex-direction: column; gap: 12px" data-rv-i="up" data-rv-n="3">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: clamp(36px, 4.2vw, 56px); line-height: 1; color: #F3F2EE">20m</span>
+<span style="font-size: 17px; font-weight: 400">straight track</span>
+<span style="font-size: 14px; line-height: 1.8; color: #A3A6AE">Cars race from start to finish, timed to a thousandth of a second.</span>
+</div>
+<div style="border-top: 1px solid #2A2D34; padding-top: 28px; display: flex; flex-direction: column; gap: 12px" data-rv-i="up" data-rv-n="4">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: clamp(36px, 4.2vw, 56px); line-height: 1; color: #F3F2EE">CO₂</span>
+<span style="font-size: 17px; font-weight: 400">cartridge power</span>
+<span style="font-size: 14px; line-height: 1.8; color: #A3A6AE">Compressed gas launches a palm-sized car down the track in an instant.</span>
+</div>
+<div style="border-top: 1px solid #2A2D34; padding-top: 28px; display: flex; flex-direction: column; gap: 12px" data-rv-i="up" data-rv-n="5">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: clamp(36px, 4.2vw, 56px); line-height: 1; color: #F3F2EE">CAD</span>
+<span style="font-size: 17px; font-weight: 400">design, CNC machining</span>
+<span style="font-size: 14px; line-height: 1.8; color: #A3A6AE">Designed in 3D CAD and tested with CFD aerodynamics: the same process as a real racing car.</span>
+</div>
+</div>
+</section>
+
+<section style="background: #F3F2EE; color: #0D0E11" data-rv="s2" class="{{ rv.s2 }}">
+<div style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 64px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); font-weight: 400; line-height: 1.3" data-rv-i="up" data-rv-n="1">From zero experience<br>to national champions.</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.9; color: #3D4048" data-rv-i="up" data-rv-n="2">Three childhood friends who love cars started this team. None of us had designed a car or run a team, and we formed just two months before the competition. Even so, we won the Development Class overall at the 2026 event. Now five strong, we are taking on the Professional Class, aiming to win the 2027 national final and go on to the world stage.</p>
+<div style="display: inline-flex; align-self: flex-start; align-items: center; gap: 12px; background: #0D0E11; color: #F3F2EE; padding: 12px 18px" data-rv-i="up" data-rv-n="3"><span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 16px; color: #FF6A33">2026</span><span style="font-size: 15px; font-weight: 400">Development Class overall winner</span></div>
+<img src="../assets/4a5602092733ef5c21a60332f1c9c20a.jpg" alt="The five members of Todoroki Racing" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block" data-rv-i="up" data-rv-n="4">
+<a href="team.html" style="align-self: flex-start; color: #0D0E11; font-weight: 400; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 10px; border-bottom: 2px solid #FF5A1F" data-rv-i="up" data-rv-n="5">Meet the team</a>
+</div>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; gap: 24px; padding: 28px 0; border-top: 1px solid #0D0E11" data-rv-i="right" data-rv-n="0">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 20px; font-weight: 400">DESIGN</h3><p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3D4048">We design in Fusion 360 and use CFD aerodynamic analysis to find a body shape that shaves off thousandths of a second.</p></div>
+</div>
+<div style="display: flex; gap: 24px; padding: 28px 0; border-top: 1px solid #C9C7C0" data-rv-i="right" data-rv-n="1">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 20px; font-weight: 400">MANUFACTURE</h3><p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3D4048">CNC machining, painting and assembly turn the design into a precise, finished car.</p></div>
+</div>
+<div style="display: flex; gap: 24px; padding: 28px 0; border-top: 1px solid #C9C7C0" data-rv-i="right" data-rv-n="2">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 20px; font-weight: 400">TEST</h3><p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3D4048">Repeated track tests and data analysis feed every improvement.</p></div>
+</div>
+<div style="display: flex; gap: 24px; padding: 28px 0; border-top: 1px solid #C9C7C0; border-bottom: 1px solid #C9C7C0" data-rv-i="right" data-rv-n="3">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 20px; font-weight: 400">ENTERPRISE</h3><p style="margin: 0; font-size: 15px; line-height: 1.8; color: #3D4048">Branding, communications and fundraising: we run the team like a real organisation.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px" data-rv="s3" class="{{ rv.s3 }}">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); font-weight: 400; line-height: 1.3" data-rv-i="up" data-rv-n="1">Member<br></h2>
+</div>
+<a href="members.html" style="color: #F3F2EE; font-weight: 400; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 10px; border-bottom: 2px solid #FF5A1F" data-rv-i="up" data-rv-n="0">See all members</a>
+</div>
+<div class="tr-row tr-n5" style="display: flex; flex-wrap: wrap; justify-content: center; --g: 24px; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px" data-rv-i="up" data-rv-n="0">
+<div style="aspect-ratio: 1 / 1; background: #17191E; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...</div>
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">TEAM PRINCIPAL</span>
+<span style="font-size: 20px; font-weight: 400">木原 正継</span>
+<span style="font-size: 14px; color: #A3A6AE">Team Manager</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px" data-rv-i="up" data-rv-n="1">
+<div style="aspect-ratio: 1 / 1; background: #17191E; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...</div>
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">DESIGN ENGINEER</span>
+<span style="font-size: 20px; font-weight: 400">西ノ宮 杏</span>
+<span style="font-size: 14px; color: #A3A6AE">Design Engineer</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px" data-rv-i="up" data-rv-n="2">
+<div style="aspect-ratio: 1 / 1; background: #17191E; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...</div>
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">MARKETING MANAGER</span>
+<span style="font-size: 20px; font-weight: 400">岩田 碧</span>
+<span style="font-size: 14px; color: #A3A6AE">Marketing Manager</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px" data-rv-i="up" data-rv-n="3">
+<div style="aspect-ratio: 1 / 1; background: #17191E; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...</div>
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">ENTERPRISE &amp; FINANCE</span>
+<span style="font-size: 20px; font-weight: 400">馬</span>
+<span style="font-size: 14px; color: #A3A6AE">Enterprise &amp; Finance</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px" data-rv-i="up" data-rv-n="4">
+<div style="aspect-ratio: 1 / 1; background: #17191E; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...</div>
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">SUSTAINABILITY &amp; SNS</span>
+<span style="font-size: 20px; font-weight: 400">木下 真希</span>
+<span style="font-size: 14px; color: #A3A6AE">Sustainability &amp; Social Media</span>
+</div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #2A2D34" data-rv="s4" class="{{ rv.s4 }}">
+<div style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); font-weight: 400; line-height: 1.3" data-rv-i="up" data-rv-n="1">Latest posts</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.9; color: #B8BBC2" data-rv-i="up" data-rv-n="2">We share our latest news on Instagram.</p>
+</div>
+<a href="https://www.instagram.com/todoroki_racing/" style="background: #FF5A1F; color: #0D0E11; font-weight: 400; text-decoration: none; padding: 0 24px; min-height: 52px; display: inline-flex; align-items: center; gap: 10px; border-radius: 2px" data-rv-i="up" data-rv-n="0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>Follow on Instagram</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 40px 32px">
+<a href="https://www.instagram.com/p/DhCWr1Do4RD/" style="display: flex; flex-direction: column; gap: 12px; color: #F3F2EE; text-decoration: none" data-rv-i="pop" data-rv-n="0">
+<img src="../assets/49e6471ccdb049a4cb0d140bed9b25c1.jpg" alt="Instagram post: Introducing a new partner of Todoroki Racing, Carbon Lab.jp (Ozawa Seimitsu Kogyo Co., Ltd.)." style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #FFFFFF">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-size: 13px; color: #A3A6AE; font-weight: 300">2026.12.16</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.7">Introducing a new partner of Todoroki Racing: Carbon Lab.jp (Ozawa Seimitsu Kogyo Co., Ltd.).</p>
+</a>
+<a href="https://www.instagram.com/p/DfQ1lX2iSR9/" style="display: flex; flex-direction: column; gap: 12px; color: #F3F2EE; text-decoration: none" data-rv-i="pop" data-rv-n="1">
+<img src="../assets/4e21762c37377ba1192ae7383ed10820.jpg" alt="Instagram post: Introducing a partner who supports Todor" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #FFFFFF">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-size: 13px; color: #A3A6AE; font-weight: 300">2026.11.02</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.7">Introducing a partner who supports Todoroki Racing: Toyo Resin Corporation.</p>
+</a>
+<a href="https://www.instagram.com/p/DdyzSpXiZqy/" style="display: flex; flex-direction: column; gap: 12px; color: #F3F2EE; text-decoration: none" data-rv-i="pop" data-rv-n="2">
+<img src="../assets/5c45e3d36ba7d92c6a3d53364a9971e2.jpg" alt="Instagram post: From three to five. With new members on " style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #FFFFFF">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-size: 13px; color: #A3A6AE; font-weight: 300">2026.09.27</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.7">From three to five. With new members on board, Todoroki Racing is now a team of five.</p>
+</a>
+<a href="https://www.instagram.com/p/DdlDGQnpxXp/" style="display: flex; flex-direction: column; gap: 12px; color: #F3F2EE; text-decoration: none" data-rv-i="pop" data-rv-n="3">
+<img src="../assets/d216e1be25f9c14b7934fb9a5d433bdf.jpg" alt="Instagram post: NEW LOGO! We unveiled Todoroki Racing’s " style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #FFFFFF">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-size: 13px; color: #A3A6AE; font-weight: 300">2026.09.21</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.7">NEW LOGO! We unveiled Todoroki Racing’s new logo, a fresh start for the next season.</p>
+</a>
+<a href="https://www.instagram.com/p/DcIgaF9JuD0/" style="display: flex; flex-direction: column; gap: 12px; color: #F3F2EE; text-decoration: none" data-rv-i="pop" data-rv-n="4">
+<img src="../assets/9b74304cca02540df194c9fc8a37c83f.jpg" alt="Instagram post: “The next speed, for the next generation" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #FFFFFF">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-size: 13px; color: #A3A6AE; font-weight: 300">2026.08.17</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.7">“The next speed, for the next generation.” We will race in the Professional Class at the 2027 STEM Racing Japan National Final.</p>
+</a>
+<a href="https://www.instagram.com/p/DZ1V4t3CQcw/" style="display: flex; flex-direction: column; gap: 12px; color: #F3F2EE; text-decoration: none" data-rv-i="pop" data-rv-n="5">
+<img src="../assets/1cc5effaf79db96cb5a2c62ba150ed09.jpg" alt="Instagram post: Childhood friends who used to play toget" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #FFFFFF">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-size: 13px; color: #A3A6AE; font-weight: 300">2026.06.20</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.7">Childhood friends who used to play together, now a team chasing the same goal for real.</p>
+</a>
+</div>
+</div>
+</section>
+
+<section style="background: #17191E; border-top: 1px solid #2A2D34" data-rv="s5" class="{{ rv.s5 }}">
+<div style="max-width: 1280px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 680px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); font-weight: 400; line-height: 1.3" data-rv-i="up" data-rv-n="1">The partners racing with us</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.9; color: #B8BBC2" data-rv-i="up" data-rv-n="2">Todoroki Racing is made possible by the support of companies, organisations and individuals.</p>
+</div>
+<div class="tr-row tr-n3" style="display: flex; flex-wrap: wrap; justify-content: center; --g: 16px; gap: 16px">
+<article style="background: #0D0E11; border: 1px solid #2A2D34; display: flex; flex-direction: column" data-rv-i="up" data-rv-n="0">
+<div style="height: 140px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box"><img src="../assets/4a3425c455de20be74409d3761cfa4b3.png" alt="Toyo Resin Corporation" style="max-width: 100%; max-height: 84px; width: auto; height: auto; display: block"></div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 11px; letter-spacing: 0.16em; color: #A3A6AE">SILVER SPONSOR</span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 400">Toyo Resin Corporation</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2; flex-grow: 1">A plastics manufacturer based in Fuji, Shizuoka. It specialises in precision medical devices and parts, and handles everything from blending resins to precision injection moulding in-house.</p>
+<a href="https://www.resin.co.jp/" style="align-self: flex-start; color: #F3F2EE; font-weight: 400; font-size: 14px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; border-bottom: 2px solid #FF5A1F">Visit website<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+</div>
+</article>
+<article style="background: #0D0E11; border: 1px solid #2A2D34; display: flex; flex-direction: column" data-rv-i="up" data-rv-n="1">
+<div style="height: 140px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box"><img src="../assets/3a7945d26b7f342231c2576e8ee1d7e0.png" alt="Kamio Memorial Hospital" style="max-width: 100%; max-height: 84px; width: auto; height: auto; display: block"></div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 11px; letter-spacing: 0.16em; color: #A3A6AE">SILVER SPONSOR</span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 400">Kamio Memorial Hospital</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2; flex-grow: 1">One of the few hospitals in Japan dedicated to ear, nose and throat medicine, with more than 100 years of history in Chiyoda, Tokyo. Its care ranges from surgery and outpatient treatment to hearing aids and cochlear implants.</p>
+<a href="https://www.kamio.org/" style="align-self: flex-start; color: #F3F2EE; font-weight: 400; font-size: 14px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; border-bottom: 2px solid #FF5A1F">Visit website<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+</div>
+</article>
+<article style="background: #0D0E11; border: 1px solid #2A2D34; display: flex; flex-direction: column" data-rv-i="up" data-rv-n="2">
+<div style="height: 140px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box"><img src="../assets/8c690ecf387f28b411089956254879b7.png" alt="Carbon Lab.jp" style="max-width: 100%; max-height: 84px; width: auto; height: auto; display: block"></div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 11px; letter-spacing: 0.16em; color: #A3A6AE">BRONZE SPONSOR</span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 400">Carbon Lab.jp (Ozawa Seimitsu Kogyo Co., Ltd.)</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2; flex-grow: 1">A carbon fibre (CFRP) machining service run by the CFRP division of Ozawa Seimitsu Kogyo Co., Ltd. They cut carbon boards, pipes and shafts from small lots and also make custom carbon parts.</p>
+<a href="https://cfrp-japan.com/" style="align-self: flex-start; color: #F3F2EE; font-weight: 400; font-size: 14px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; border-bottom: 2px solid #FF5A1F">Visit website<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+</div>
+</article>
+</div>
+<div style="background: #FF5A1F; color: #0D0E11; padding: 48px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px" data-rv-i="wipe" data-rv-n="0">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<h3 style="margin: 0; font-size: clamp(24px, 2.6vw, 32px); font-weight: 400">We're looking for sponsors</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.8">Put your logo on our car and pit display, and help develop the next generation of engineers.</p>
+</div>
+<a href="sponsors.html#plans" style="background: #0D0E11; color: #F3F2EE; font-weight: 400; text-decoration: none; padding: 0 28px; min-height: 52px; display: inline-flex; align-items: center; gap: 10px; border-radius: 2px">Sponsorship details</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #0A0B0D; border-top: 1px solid #2A2D34" data-rv="s6" class="{{ rv.s6 }}">
+<div style="max-width: 1280px; margin: 0 auto; padding: 72px 32px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 24px" data-rv-i="up" data-rv-n="0">TODOROKI RACING</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #A3A6AE" data-rv-i="up" data-rv-n="1">A student team competing in STEM Racing.</p>
+</div>
+<nav aria-label="Footer menu" style="display: flex; flex-direction: column; gap: 4px; font-size: 14px" data-rv-i="up" data-rv-n="0">
+<a href="stem-racing.html" style="color: #F3F2EE; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center">About STEM Racing</a>
+<a href="team.html" style="color: #F3F2EE; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center">Team</a>
+<a href="members.html" style="color: #F3F2EE; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center">Members</a>
+<a href="sponsors.html" style="color: #F3F2EE; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center">Sponsors</a>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px" data-rv-i="up" data-rv-n="1">
+<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.16em; color: #A3A6AE">CONTACT</span>
+<a href="mailto:todorokiracing2026@gmail.com" style="color: #F3F2EE">todorokiracing2026@gmail.com</a>
+<a href="https://www.instagram.com/todoroki_racing/" style="color: #A3A6AE">Instagram @todoroki_racing</a>
+</div>
+</div>
+<div style="border-top: 1px solid #2A2D34; padding-top: 24px; font-size: 12px; color: #A3A6AE">© Todoroki Racing</div>
+</div>
+</footer>
+
+</div>
+</div>
+<script type="text/x-dc" data-dc-script data-props='{"machineSize":{"editor":"range","min":40,"max":100,"step":2,"unit":"%","default":62},"$preview":{"width":1440,"height":6800}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { phase: 0, seen: {} };
+}
+componentDidMount() {
+const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduce) { const hv = document.querySelector('.tr-hero video'); if (hv) { hv.removeAttribute('autoplay'); try { hv.pause(); } catch (e) {} } }
+if (reduce) { this.setState({ phase: 4, seen: this.allSeen() }); return; }
+const start = () => {
+if (this.started) return;
+this.started = true;
+clearTimeout(this.t0);
+this.setState({ phase: 1 });
+this.t1 = setTimeout(() => this.setState({ phase: 2 }), 1000);
+this.t2 = setTimeout(() => { this.setState({ phase: 3 }); this.watch(); }, 2200);
+this.t3 = setTimeout(() => this.setState({ phase: 4 }), 3300);
+};
+const whenDrawn = () => requestAnimationFrame(() => requestAnimationFrame(() => { this.t4 = setTimeout(start, 150); }));
+const fonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+fonts.then(whenDrawn, whenDrawn);
+this.t0 = setTimeout(start, 8000);
+}
+allSeen() {
+const all = {};
+document.querySelectorAll('[data-rv]').forEach((el) => { all[el.getAttribute('data-rv')] = true; });
+return all;
+}
+watch() {
+if (this.io || typeof IntersectionObserver === 'undefined') { if (!this.io) this.setState({ seen: this.allSeen() }); return; }
+this.io = new IntersectionObserver((entries) => {
+const add = {};
+entries.forEach((en) => { if (en.isIntersecting) { add[en.target.getAttribute('data-rv')] = true; this.io.unobserve(en.target); } });
+if (Object.keys(add).length) this.setState((st) => ({ seen: Object.assign({}, st.seen, add) }));
+}, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+document.querySelectorAll('[data-rv]').forEach((el) => this.io.observe(el));
+}
+componentWillUnmount() {
+if (this.io) this.io.disconnect();
+[this.t0, this.t1, this.t2, this.t3, this.t4].forEach((t) => clearTimeout(t));
+}
+renderVals() {
+const phase = this.state.phase;
+return {
+showLoader: phase < 4,
+loaderClass: ['tr-loader', 'tr-loader tr-run', 'tr-loader tr-run tr-stem', 'tr-loader tr-run tr-stem tr-out', 'tr-loader'][phase],
+rv: { s1: this.state.seen && this.state.seen.s1 ? 'tr-rv tr-in' : 'tr-rv', s2: this.state.seen && this.state.seen.s2 ? 'tr-rv tr-in' : 'tr-rv', s3: this.state.seen && this.state.seen.s3 ? 'tr-rv tr-in' : 'tr-rv', s4: this.state.seen && this.state.seen.s4 ? 'tr-rv tr-in' : 'tr-rv', s5: this.state.seen && this.state.seen.s5 ? 'tr-rv tr-in' : 'tr-rv', s6: this.state.seen && this.state.seen.s6 ? 'tr-rv tr-in' : 'tr-rv' },
+heroClass: phase >= 3 ? 'tr-hero tr-reveal' : 'tr-hero tr-pre',
+machineWidth: 'min(' + (this.props.machineSize ?? 62) + '%, 1100px)'
+};
+}
+}
+</script>
+<script src="../assets/dc-lite.js"></script>
+</body>
+</html>
