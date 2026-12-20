@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://todorokiracing.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://todorokiracing.com/stem-racing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/stem-racing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/stem-racing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/stem-racing.html"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://todorokiracing.com/team.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/team.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/team.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/team.html"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://todorokiracing.com/members.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/members.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/members.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/members.html"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://todorokiracing.com/sponsors.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/sponsors.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/sponsors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/sponsors.html"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://todorokiracing.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://todorokiracing.com/en/stem-racing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/stem-racing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/stem-racing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/stem-racing.html"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://todorokiracing.com/en/team.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/team.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/team.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/team.html"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://todorokiracing.com/en/members.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/members.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/members.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/members.html"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://todorokiracing.com/en/sponsors.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://todorokiracing.com/sponsors.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorokiracing.com/en/sponsors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorokiracing.com/sponsors.html"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+</urlset>

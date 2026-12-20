@@ -19,7 +19,9 @@
         } else {
           for (var i = 0; i < n.attributes.length; i++) {
             var a = n.attributes[i];
-            if (a.value.indexOf('{{') !== -1) b.push({ kind: 'attr', el: n, name: a.name, tpl: a.value });
+            if (a.name === 'data-dct-text') b.push({ kind: 'text', el: n.firstChild || n.appendChild(document.createTextNode('')), tpl: a.value });
+            else if (a.name.indexOf('data-dct-') === 0) b.push({ kind: 'attr', el: n, name: a.name.slice(9), tpl: a.value });
+            else if (a.value.indexOf('{{') !== -1) b.push({ kind: 'attr', el: n, name: a.name, tpl: a.value });
           }
         }
       } else if (n.nodeType === 3 && n.nodeValue.indexOf('{{') !== -1) {
