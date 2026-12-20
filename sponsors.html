@@ -289,30 +289,32 @@ a{color:#FF6A33}a:hover{color:#FF8A5C}
 <p style="margin: 0; font-size: 16px; line-height: 1.9; color: #B8BBC2">ご質問だけでも大歓迎です。担当メンバーよりご連絡します。資料（スポンサー提案書）もお送りできます。</p>
 <p style="margin: 0; font-size: 15px; line-height: 1.9">メール：<a href="mailto:todorokiracing2026@gmail.com" style="color: #F3F2EE">todorokiracing2026@gmail.com</a></p>
 </div>
-<form style="background: #F3F2EE; color: #0D0E11; padding: 40px; display: flex; flex-direction: column; gap: 20px">
+<form style="background: #F3F2EE; color: #0D0E11; padding: 40px; display: flex; flex-direction: column; gap: 20px" id="tr-contact">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="name" style="font-size: 14px; font-weight: 400">お名前</label>
-<input id="name" type="text" autocomplete="name" style="min-height: 48px; padding: 0 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px; box-sizing: border-box">
+<input id="name" type="text" autocomplete="name" name="name" required style="min-height: 48px; padding: 0 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px; box-sizing: border-box">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="org" style="font-size: 14px; font-weight: 400">会社名・団体名</label>
-<input id="org" type="text" autocomplete="organization" style="min-height: 48px; padding: 0 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px; box-sizing: border-box">
+<input id="org" type="text" autocomplete="organization" name="org" style="min-height: 48px; padding: 0 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px; box-sizing: border-box">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="email" style="font-size: 14px; font-weight: 400">メールアドレス</label>
-<input id="email" type="email" autocomplete="email" style="min-height: 48px; padding: 0 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px; box-sizing: border-box">
+<input id="email" type="email" autocomplete="email" name="email" required style="min-height: 48px; padding: 0 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px; box-sizing: border-box">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="plan" style="font-size: 14px; font-weight: 400">ご関心のあるプラン</label>
-<select id="plan" style="min-height: 48px; padding: 0 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px">
+<select id="plan" name="plan" style="min-height: 48px; padding: 0 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px">
 <option>未定・相談したい</option><option>タイトル</option><option>プラチナ</option><option>ゴールド</option><option>シルバー</option><option>ブロンズ</option><option>現物協賛</option>
 </select>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="msg" style="font-size: 14px; font-weight: 400">お問い合わせ内容</label>
-<textarea id="msg" rows="5" style="padding: 12px 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px; resize: vertical"></textarea>
+<textarea id="msg" rows="5" name="msg" required style="padding: 12px 14px; font-size: 16px; font-family: inherit; color: #0D0E11; background: #FFFFFF; border: 1px solid #8A8C92; border-radius: 2px; resize: vertical"></textarea>
 </div>
-<button type="button" style="align-self: flex-start; background: #0D0E11; color: #F3F2EE; font-family: inherit; font-size: 16px; font-weight: 400; border: 0; padding: 0 32px; min-height: 52px; border-radius: 2px; cursor: pointer">送信する</button>
+<button type="submit" style="align-self: flex-start; background: #0D0E11; color: #F3F2EE; font-family: inherit; font-size: 16px; font-weight: 400; border: 0; padding: 0 32px; min-height: 52px; border-radius: 2px; cursor: pointer">送信する</button>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #3D4048">「送信する」を押すと、入力内容が書き込まれた状態でメールアプリが開きます。</p>
+<p id="tr-contact-status" role="status" hidden style="margin: 0; padding: 14px 16px; background: #FFFFFF; border: 1px solid #C9C7C0; font-size: 14px; line-height: 1.8; color: #0D0E11">メールアプリが開きます。内容を確認して、そのまま送信してください。開かない場合は、<a href="mailto:todorokiracing2026@gmail.com" style="color: #0D0E11">todorokiracing2026@gmail.com</a> まで直接お送りください。</p>
 </form>
 </div>
 </section>
@@ -367,5 +369,21 @@ return { introClass: this.state && this.state.introGo ? 'tr-intro tr-go' : 'tr-i
 }
 </script>
 <script src="assets/dc-lite.js"></script>
+<script>
+(function () {
+  var form = document.getElementById('tr-contact');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    function v(id) { var el = document.getElementById(id); return el && el.value ? String(el.value).trim() : ''; }
+    var name = v('name'), org = v('org'), email = v('email'), plan = v('plan'), msg = v('msg');
+    var subject = '【スポンサーのお問い合わせ】' + (org || name);
+    var body = ['お名前：' + name, '会社名・団体名：' + org, 'メールアドレス：' + email, 'ご関心のあるプラン：' + plan, '', 'お問い合わせ内容：', msg].join('\n');
+    var status = document.getElementById('tr-contact-status');
+    if (status) status.hidden = false;
+    window.location.href = 'mailto:todorokiracing2026@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
 </body>
 </html>
