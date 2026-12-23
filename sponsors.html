@@ -27,6 +27,7 @@ p{text-wrap:pretty}
 :is(a,button,input,select,textarea,summary):focus-visible{outline:2px solid #FF6A33;outline-offset:3px}
 body{margin:0;background:#0D0E11}
 a{color:#FF6A33}a:hover{color:#FF8A5C}
+.tr-supporters a{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;background:#FFFFFF;padding:20px;box-sizing:border-box;transition:opacity .2s}.tr-supporters a:hover{opacity:.85}.tr-supporters img{display:block;max-width:100%;max-height:100%;object-fit:contain}
 @keyframes tr-text-in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .tr-intro :is(p,h1,a,img){opacity:0}
 .tr-intro.tr-go :is(p,h1,a,img){animation:tr-text-in .8s cubic-bezier(.2,.7,.2,1) both}
@@ -278,6 +279,18 @@ a{color:#FF6A33}a:hover{color:#FF8A5C}
 <div aria-hidden="true" style="height: 8px; background: #2A2D34"><div style="height: 100%; width: 38.1%; background: #FF5A1F"></div></div>
 </div>
 </div>
+</div>
+</div>
+</section>
+
+<section id="supporters" style="border-top: 1px solid #2A2D34">
+<div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px 112px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); font-weight: 400; line-height: 1.3">サポーター</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.9; color: #B8BBC2; max-width: 640px">Todoroki Racingの活動を応援してくださっている企業・団体の皆さまです。ロゴを押すと、各社のサイトが開きます。</p>
+</div>
+<div class="tr-supporters" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 16px">
+<a href="https://tanqgakusha.jp/" target="_blank" rel="noopener" aria-label="探究学舎（公式サイトを新しいタブで開く）"><img src="assets/16008adaf5afbd7245ee07aa52550811.png" alt="探究学舎"></a>
 </div>
 </div>
 </section>
