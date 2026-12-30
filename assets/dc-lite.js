@@ -19,7 +19,8 @@
         } else {
           for (var i = 0; i < n.attributes.length; i++) {
             var a = n.attributes[i];
-            if (a.name === 'data-dct-text') b.push({ kind: 'text', el: n.firstChild || n.appendChild(document.createTextNode('')), tpl: a.value });
+            if (a.name.indexOf('data-dce-') === 0) b.push({ kind: 'event', el: n, type: a.name.slice(9), expr: a.value });
+            else if (a.name === 'data-dct-text') b.push({ kind: 'text', el: n.firstChild || n.appendChild(document.createTextNode('')), tpl: a.value });
             else if (a.name.indexOf('data-dct-') === 0) b.push({ kind: 'attr', el: n, name: a.name.slice(9), tpl: a.value });
             else if (a.value.indexOf('{{') !== -1) b.push({ kind: 'attr', el: n, name: a.name, tpl: a.value });
           }
@@ -50,9 +51,18 @@
     } catch (e) {}
     var Component = Function('DCLogic', script.textContent + '\n;return Component;')(DCLogic);
     var c = new Component(props);
+    var latest = {};
+    bindings.forEach(function (b) {
+      if (b.kind === 'event') b.el.addEventListener(b.type, function (e) {
+        var fn = evalExpr(latest, b.expr);
+        if (typeof fn === 'function') fn(e);
+      });
+    });
     c.__render = function () {
       var vals = c.renderVals ? c.renderVals() : {};
+      latest = vals;
       bindings.forEach(function (b) {
+        if (b.kind === 'event') return;
         if (b.kind === 'attr') { var v = fill(b.tpl, vals); if (b.el.getAttribute(b.name) !== v) b.el.setAttribute(b.name, v); }
         else if (b.kind === 'text') { var t = fill(b.tpl, vals); if (b.el.nodeValue !== t) b.el.nodeValue = t; }
         else b.el.style.display = evalExpr(vals, b.expr) ? 'contents' : 'none';
