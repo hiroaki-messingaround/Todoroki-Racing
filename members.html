@@ -27,6 +27,7 @@ p{text-wrap:pretty}
 :is(a,button,input,select,textarea,summary):focus-visible{outline:2px solid #FF6A33;outline-offset:3px}
 body{margin:0;background:#0D0E11}
 a{color:#FF6A33}a:hover{color:#FF8A5C}
+@media (max-width:560px){.tr-mrow{gap:20px!important;padding:28px 0!important}.tr-mphoto{width:140px!important}}
 @keyframes tr-text-in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .tr-intro :is(p,h1,a,img){opacity:0}
 .tr-intro.tr-go :is(p,h1,a,img){animation:tr-text-in .8s cubic-bezier(.2,.7,.2,1) both}
@@ -80,62 +81,63 @@ a{color:#FF6A33}a:hover{color:#FF8A5C}
 </figure>
 </section>
 
-<section class="tr-row tr-n5c" style="max-width: 1280px; margin: 0 auto; padding: 64px 32px 112px; display: flex; flex-wrap: wrap; justify-content: center; --g: 24px; gap: 24px">
-<article style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-direction: column">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E2026; border-bottom: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
+<section style="max-width: 1040px; margin: 0 auto; padding: 64px 32px 112px; display: flex; flex-direction: column">
+<article class="tr-mrow" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; padding: 40px 0; border-top: 1px solid #2A2D34">
+<div class="tr-mphoto" style="position: relative; width: 200px; flex-shrink: 0; aspect-ratio: 4 / 5; background: #1E2026; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
 </div>
-<div style="padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">TEAM PRINCIPAL</span>
-<h3 style="margin: 0; font-size: 24px; font-weight: 400">木原 正継</h3>
+<h3 style="margin: 0; font-size: 28px; font-weight: 400">木原 正継</h3>
 <p style="margin: 0; font-size: 14px; color: #A3A6AE">チームマネージャー</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2">全体の進行管理、スケジュール、大会エントリーを担当。</p>
-<p style="margin: 8px 0 0; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
+<p style="margin: 8px 0 0; max-width: 560px; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
 </div>
 </article>
-<article style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-direction: column">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E2026; border-bottom: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
+<article class="tr-mrow" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; padding: 40px 0; border-top: 1px solid #2A2D34">
+<div class="tr-mphoto" style="position: relative; width: 200px; flex-shrink: 0; aspect-ratio: 4 / 5; background: #1E2026; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
 </div>
-<div style="padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">DESIGN ENGINEER</span>
-<h3 style="margin: 0; font-size: 24px; font-weight: 400">西ノ宮 杏</h3>
+<h3 style="margin: 0; font-size: 28px; font-weight: 400">西ノ宮 杏</h3>
 <p style="margin: 0; font-size: 14px; color: #A3A6AE">設計エンジニア</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2">CADによるボディ設計と空力解析を担当。</p>
-<p style="margin: 8px 0 0; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
+<p style="margin: 8px 0 0; max-width: 560px; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
 </div>
 </article>
-<article style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-direction: column">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E2026; border-bottom: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
+<article class="tr-mrow" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; padding: 40px 0; border-top: 1px solid #2A2D34">
+<div class="tr-mphoto" style="position: relative; width: 200px; flex-shrink: 0; aspect-ratio: 4 / 5; background: #1E2026; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
 </div>
-<div style="padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">MARKETING MANAGER</span>
-<h3 style="margin: 0; font-size: 24px; font-weight: 400">岩田 碧</h3>
+<h3 style="margin: 0; font-size: 28px; font-weight: 400">岩田 碧</h3>
 <p style="margin: 0; font-size: 14px; color: #A3A6AE">マーケティングマネージャー</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2">スポンサー獲得と渉外を担当。</p>
-<p style="margin: 8px 0 0; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
+<p style="margin: 8px 0 0; max-width: 560px; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
 </div>
 </article>
-<article style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-direction: column">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E2026; border-bottom: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
+<article class="tr-mrow" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; padding: 40px 0; border-top: 1px solid #2A2D34">
+<div class="tr-mphoto" style="position: relative; width: 200px; flex-shrink: 0; aspect-ratio: 4 / 5; background: #1E2026; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
 </div>
-<div style="padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">ENTERPRISE &amp; FINANCE</span>
-<h3 style="margin: 0; font-size: 24px; font-weight: 400">馬</h3>
+<h3 style="margin: 0; font-size: 28px; font-weight: 400">馬</h3>
 <p style="margin: 0; font-size: 14px; color: #A3A6AE">エンタープライズ・財務</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2">チーム運営の企画と予算管理を担当。</p>
-<p style="margin: 8px 0 0; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
+<p style="margin: 8px 0 0; max-width: 560px; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
 </div>
 </article>
-<article style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-direction: column">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E2026; border-bottom: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
+<article class="tr-mrow" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; padding: 40px 0; border-top: 1px solid #2A2D34">
+<div class="tr-mphoto" style="position: relative; width: 200px; flex-shrink: 0; aspect-ratio: 4 / 5; background: #1E2026; border: 1px dashed #3A3D45; display: flex; align-items: center; justify-content: center; color: #A3A6AE; font-size: 13px">Coming soon...
 </div>
-<div style="padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 12px; letter-spacing: 0.14em; color: #FF6A33">SUSTAINABILITY &amp; SNS</span>
-<h3 style="margin: 0; font-size: 24px; font-weight: 400">木下 真希</h3>
+<h3 style="margin: 0; font-size: 28px; font-weight: 400">木下 真希</h3>
 <p style="margin: 0; font-size: 14px; color: #A3A6AE">サステナビリティ・SNS</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2">サステナビリティプロジェクトとSNS発信を担当。</p>
-<p style="margin: 8px 0 0; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
+<p style="margin: 8px 0 0; max-width: 560px; padding-top: 16px; border-top: 1px solid #2A2D34; font-size: 15px; line-height: 1.8; color: #8E929B">Coming soon...</p>
 </div>
 </article>
+<div style="border-top: 1px solid #2A2D34"></div>
 </section>
 
 <section style="background: #F3F2EE; color: #0D0E11">

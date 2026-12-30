@@ -27,6 +27,7 @@ p{text-wrap:pretty}
 :is(a,button,input,select,textarea,summary):focus-visible{outline:2px solid #FF6A33;outline-offset:3px}
 body{margin:0;background:#0D0E11}
 a{color:#FF6A33}a:hover{color:#FF8A5C}
+.tr-sp-logo{flex:0 0 320px}@media (max-width:720px){.tr-sp-logo{flex-basis:100%}}
 .tr-supporters a{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;background:#FFFFFF;padding:20px;box-sizing:border-box;transition:opacity .2s}.tr-supporters a:hover{opacity:.85}.tr-supporters img{display:block;max-width:100%;max-height:100%;object-fit:contain}
 @keyframes tr-text-in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .tr-intro :is(p,h1,a,img){opacity:0}
@@ -100,20 +101,20 @@ a{color:#FF6A33}a:hover{color:#FF8A5C}
 </div>
 <div style="display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 13px; letter-spacing: 0.18em; color: #F3F2EE">SILVER<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; letter-spacing: 0.04em; font-weight: 400; color: #A3A6AE; margin-left: 12px">シルバー</span></h3></div>
-<div class="tr-row tr-n2" style="display: flex; flex-wrap: wrap; justify-content: center; --g: 16px; gap: 16px">
-<article style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-direction: column">
-<div style="height: 140px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box"><img src="assets/4a3425c455de20be74409d3761cfa4b3.png" alt="東洋レヂン株式会社" style="max-width: 100%; max-height: 84px; width: auto; height: auto; display: block"></div>
-<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
-<h4 style="margin: 0; font-size: 18px; font-weight: 400">東洋レヂン株式会社</h4>
-<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2; flex-grow: 1">静岡県富士市に本社を置くプラスチック製品メーカー。精密な医療機器・部品づくりを中心に、樹脂の配合（コンパウンド）から精密射出成形までを一貫して手がけています。</p>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<article class="tr-sp-card" style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-wrap: wrap; align-items: stretch">
+<div class="tr-sp-logo" style="min-height: 190px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 28px; box-sizing: border-box"><img src="assets/4a3425c455de20be74409d3761cfa4b3.png" alt="東洋レヂン株式会社" style="max-width: 100%; max-height: 120px; width: auto; height: auto; display: block"></div>
+<div style="flex: 1 1 320px; min-width: 0; padding: 32px 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<h4 style="margin: 0; font-size: 22px; font-weight: 400">東洋レヂン株式会社</h4>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2; max-width: 640px">静岡県富士市に本社を置くプラスチック製品メーカー。精密な医療機器・部品づくりを中心に、樹脂の配合（コンパウンド）から精密射出成形までを一貫して手がけています。</p>
 <a href="https://www.resin.co.jp/" style="align-self: flex-start; color: #F3F2EE; font-weight: 400; font-size: 14px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; border-bottom: 2px solid #FF5A1F">公式サイト<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
 </div>
 </article>
-<article style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-direction: column">
-<div style="height: 140px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box"><img src="assets/3a7945d26b7f342231c2576e8ee1d7e0.png" alt="神尾記念病院" style="max-width: 100%; max-height: 84px; width: auto; height: auto; display: block"></div>
-<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
-<h4 style="margin: 0; font-size: 18px; font-weight: 400">神尾記念病院</h4>
-<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2; flex-grow: 1">東京・千代田区で100年以上の歴史を持つ、全国でも数少ない耳鼻咽喉科の専門病院。手術や外来診療から補聴器・人工内耳まで、耳・鼻・のどの医療を幅広く担っています。</p>
+<article class="tr-sp-card" style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-wrap: wrap; align-items: stretch">
+<div class="tr-sp-logo" style="min-height: 190px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 28px; box-sizing: border-box"><img src="assets/3a7945d26b7f342231c2576e8ee1d7e0.png" alt="神尾記念病院" style="max-width: 100%; max-height: 120px; width: auto; height: auto; display: block"></div>
+<div style="flex: 1 1 320px; min-width: 0; padding: 32px 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<h4 style="margin: 0; font-size: 22px; font-weight: 400">神尾記念病院</h4>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2; max-width: 640px">東京・千代田区で100年以上の歴史を持つ、全国でも数少ない耳鼻咽喉科の専門病院。手術や外来診療から補聴器・人工内耳まで、耳・鼻・のどの医療を幅広く担っています。</p>
 <a href="https://www.kamio.org/" style="align-self: flex-start; color: #F3F2EE; font-weight: 400; font-size: 14px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; border-bottom: 2px solid #FF5A1F">公式サイト<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
 </div>
 </article>
@@ -121,12 +122,12 @@ a{color:#FF6A33}a:hover{color:#FF8A5C}
 </div>
 <div style="display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; font-weight: 300; font-size: 13px; letter-spacing: 0.18em; color: #F3F2EE">BRONZE<span style="font-family: 'Century Gothic', 'Jost', 'FOT-ロダン ProN', 'FOT-Rodin ProN', 'fot-rodin-pron', 'FOT-ロダン Pro', 'FOT-Rodin Pro', 'Noto Sans JP', sans-serif; letter-spacing: 0.04em; font-weight: 400; color: #A3A6AE; margin-left: 12px">ブロンズ</span></h3></div>
-<div class="tr-row tr-n2" style="display: flex; flex-wrap: wrap; justify-content: flex-start; --g: 16px; gap: 16px">
-<article style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-direction: column">
-<div style="height: 140px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box"><img src="assets/8c690ecf387f28b411089956254879b7.png" alt="カーボンラボ.jp" style="max-width: 100%; max-height: 84px; width: auto; height: auto; display: block"></div>
-<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
-<h4 style="margin: 0; font-size: 18px; font-weight: 400">カーボンラボ.jp（株式会社小沢精密工業）</h4>
-<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2; flex-grow: 1">株式会社小沢精密工業のCFRP事業部が運営する、カーボン（炭素繊維強化プラスチック）加工の専門サービス。板・パイプ・シャフトの切削加工を小ロットから受け付け、オーダーメイドのカーボンパーツ製作にも対応しています。</p>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<article class="tr-sp-card" style="background: #17191E; border: 1px solid #2A2D34; display: flex; flex-wrap: wrap; align-items: stretch">
+<div class="tr-sp-logo" style="min-height: 190px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 28px; box-sizing: border-box"><img src="assets/8c690ecf387f28b411089956254879b7.png" alt="カーボンラボ.jp" style="max-width: 100%; max-height: 120px; width: auto; height: auto; display: block"></div>
+<div style="flex: 1 1 320px; min-width: 0; padding: 32px 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<h4 style="margin: 0; font-size: 22px; font-weight: 400">カーボンラボ.jp（株式会社小沢精密工業）</h4>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #B8BBC2; max-width: 640px">株式会社小沢精密工業のCFRP事業部が運営する、カーボン（炭素繊維強化プラスチック）加工の専門サービス。板・パイプ・シャフトの切削加工を小ロットから受け付け、オーダーメイドのカーボンパーツ製作にも対応しています。</p>
 <a href="https://cfrp-japan.com/" style="align-self: flex-start; color: #F3F2EE; font-weight: 400; font-size: 14px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; border-bottom: 2px solid #FF5A1F">公式サイト<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
 </div>
 </article>
